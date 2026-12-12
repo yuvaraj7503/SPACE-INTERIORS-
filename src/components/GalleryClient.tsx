@@ -45,13 +45,18 @@ export function GalleryClient() {
 
   useEffect(() => {
     if (lightboxIndex === null) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") closeLightbox();
       if (e.key === "ArrowLeft") showPrev();
       if (e.key === "ArrowRight") showNext();
     };
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
   }, [lightboxIndex, closeLightbox, showPrev, showNext]);
 
   const activeItem =
@@ -130,26 +135,26 @@ export function GalleryClient() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 bg-[#222222]/95 backdrop-blur-sm flex items-center justify-center p-4"
+            className="fixed inset-0 z-[60] bg-[#222222]/95 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6"
             role="dialog"
             aria-modal="true"
             aria-label={activeItem.title}
             onClick={closeLightbox}
           >
             <div
-              className="relative w-full max-w-5xl bg-[#222222] border border-white/15 rounded-sm overflow-hidden shadow-2xl"
+              className="relative w-full max-w-5xl max-h-[92vh] flex flex-col bg-[#222222] border border-white/15 rounded-sm overflow-hidden shadow-2xl"
               onClick={(e) => e.stopPropagation()}
             >
               <button
                 type="button"
                 onClick={closeLightbox}
                 aria-label="Close lightbox"
-                className="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-[#222222]/80 text-white hover:bg-[#C99A3B] transition-colors flex items-center justify-center cursor-pointer"
+                className="absolute top-3 right-3 z-20 w-10 h-10 rounded-full bg-[#222222]/90 border border-[#C99A3B]/60 text-white hover:bg-[#C99A3B] transition-colors flex items-center justify-center cursor-pointer shadow-lg"
               >
                 <X className="w-5 h-5" />
               </button>
 
-              <div className="relative w-full aspect-[16/10] bg-black">
+              <div className="relative w-full h-[55vh] sm:h-[68vh] bg-black shrink-0">
                 <Image
                   src={activeItem.image}
                   alt={activeItem.imageAlt}
@@ -159,7 +164,7 @@ export function GalleryClient() {
                 />
               </div>
 
-              <div className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-t border-white/10">
+              <div className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-t border-white/10 bg-[#222222]">
                 <div>
                   <span className="text-xs uppercase tracking-[0.2em] text-[#C99A3B] font-semibold">
                     {activeItem.category} • {activeItem.location}, Tamil Nadu
