@@ -6,9 +6,9 @@ export const SITE_CONFIG = {
     "SPACE INTERIORS PRIVATE LIMITED is a premier interior design and architectural studio in Tamil Nadu, crafting luxury residential interiors, commercial spaces, modular kitchens, 3D visualizations, and exterior designs.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://spaceinteriors.in",
   email: "info@spaceinteriors.in",
-  phone: "+91 98765 43210",
-  phoneDisplay: "+91 98765 43210",
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919876543210",
+  phone: "+91 99949 71985",
+  phoneDisplay: "+91 99949 71985",
+  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919994971985",
   address: {
     street: "No. 42, Anna Salai, Teynampet",
     city: "Chennai",
