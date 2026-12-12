@@ -73,8 +73,8 @@ export default function AboutPage() {
             <FadeIn className="lg:col-span-6">
               <div className="relative aspect-[4/3] rounded-sm overflow-hidden shadow-xl border border-[#222222]/10">
                 <Image
-                  src="/images/hero-living.jpg"
-                  alt="Signature luxury living space designed by SPACE INTERIORS PRIVATE LIMITED"
+                  src="/images/luxury-dining.jpg"
+                  alt="Signature luxury dining space designed by SPACE INTERIORS PRIVATE LIMITED"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"

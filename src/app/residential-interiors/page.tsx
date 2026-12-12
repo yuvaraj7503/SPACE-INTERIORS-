@@ -132,8 +132,8 @@ export default function ResidentialInteriorsPage() {
               },
               {
                 title: "Master & Kids Bedrooms",
-                image: "/images/luxury-bedroom.jpg",
-                alt: "Contemporary luxury master bedroom",
+                image: "/images/wardrobe-bedroom.jpg",
+                alt: "Contemporary luxury bedroom with fluted glass wardrobe",
                 desc: "Upholstered headboards, fluted timber accents, ergonomic study corners, and space-maximizing sliding wardrobes.",
               },
               {

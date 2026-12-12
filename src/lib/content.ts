@@ -171,7 +171,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     location: "Chennai, Tamil Nadu",
     area: "4,800 sq.ft.",
     year: "2025",
-    image: "/images/hero-living.jpg",
+    image: "/images/after-room.jpg",
     imageAlt: "Luxury minimalist living room in Chennai villa by SPACE INTERIORS",
     summary:
       "A serene, light-filled 4BHK villa featuring Italian Statuario flooring, custom brass-inlaid panelling, and bespoke walnut joinery.",
@@ -188,8 +188,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     location: "Coimbatore, Tamil Nadu",
     area: "7,200 sq.ft.",
     year: "2025",
-    image: "/images/commercial-office.jpg",
-    imageAlt: "Corporate office reception lounge in Coimbatore by SPACE INTERIORS",
+    image: "/images/boutique-showroom.jpg",
+    imageAlt: "Commercial luxury showroom and executive lounge in Coimbatore by SPACE INTERIORS",
     summary:
       "An executive headquarters with acoustic slatted walls, frameless glass boardrooms, and warm hospitality-inspired reception zones.",
     highlights: [
@@ -222,8 +222,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     location: "Salem, Tamil Nadu",
     area: "3,600 sq.ft.",
     year: "2024",
-    image: "/images/luxury-bedroom.jpg",
-    imageAlt: "Luxury master bedroom suite in Salem villa by SPACE INTERIORS",
+    image: "/images/wardrobe-bedroom.jpg",
+    imageAlt: "Luxury bedroom and fluted glass wardrobe suite in Salem villa by SPACE INTERIORS",
     summary:
       "Warm timber fluting, upholstered charcoal headboards, and layered cove lighting designed for restful luxury living.",
     highlights: [
@@ -295,6 +295,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "g4",
+    title: "Fluted Glass Sliding Wardrobe Suite",
+    category: "Bedrooms",
+    location: "Erode",
+    image: "/images/wardrobe-bedroom.jpg",
+    imageAlt: "Luxury bedroom with charcoal fluted glass wardrobe and gold handles",
+  },
+  {
+    id: "g5",
     title: "Charcoal & Gold Island Kitchen",
     category: "Modular Kitchens",
     location: "Dharmapuri",
@@ -302,7 +310,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     imageAlt: "Contemporary charcoal modular kitchen with marble island",
   },
   {
-    id: "g5",
+    id: "g6",
     title: "Executive Reception & Lounge",
     category: "Commercial",
     location: "Coimbatore",
@@ -310,7 +318,15 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     imageAlt: "Luxury corporate office reception interior",
   },
   {
-    id: "g6",
+    id: "g7",
+    title: "Luxury Retail & Design Showroom",
+    category: "Commercial",
+    location: "Chennai",
+    image: "/images/boutique-showroom.jpg",
+    imageAlt: "Modern luxury retail showroom with charcoal shelving and gold LED lighting",
+  },
+  {
+    id: "g8",
     title: "Double-Height Staircase 3D Render",
     category: "3D & Details",
     location: "Hosur",
@@ -318,7 +334,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     imageAlt: "3D visualization of double-height luxury living and staircase",
   },
   {
-    id: "g7",
+    id: "g9",
     title: "Contemporary Villa Facade at Dusk",
     category: "Exterior",
     location: "Madurai",
@@ -326,7 +342,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     imageAlt: "Modern luxury villa exterior facade at dusk",
   },
   {
-    id: "g8",
+    id: "g10",
     title: "Bespoke Brass & Fluted Joinery",
     category: "3D & Details",
     location: "Trichy",
