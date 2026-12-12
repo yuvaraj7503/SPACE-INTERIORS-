@@ -154,7 +154,7 @@ export function GalleryClient() {
                 <X className="w-5 h-5" />
               </button>
 
-              <div className="relative w-full h-[55vh] sm:h-[68vh] bg-black shrink-0">
+              <div className="relative w-full h-[44vh] sm:h-[68vh] bg-black shrink-0">
                 <Image
                   src={activeItem.image}
                   alt={activeItem.imageAlt}

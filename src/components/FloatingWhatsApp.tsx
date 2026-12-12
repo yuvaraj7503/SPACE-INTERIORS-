@@ -10,7 +10,7 @@ export function FloatingWhatsApp() {
       rel="noopener noreferrer"
       aria-label="Chat with SPACE INTERIORS on WhatsApp"
       title="WhatsApp Enquiry"
-      className="fixed bottom-6 right-6 z-40 group flex items-center gap-2.5 bg-[#222222] text-white border border-[#C99A3B] hover:bg-[#C99A3B] hover:border-[#C99A3B] shadow-xl rounded-full px-4 py-3 transition-all duration-300"
+      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 group flex items-center gap-2.5 bg-[#222222] text-white border border-[#C99A3B] hover:bg-[#C99A3B] hover:border-[#C99A3B] shadow-xl rounded-full p-3.5 sm:px-4 sm:py-3 transition-all duration-300"
     >
       <svg
         viewBox="0 0 24 24"

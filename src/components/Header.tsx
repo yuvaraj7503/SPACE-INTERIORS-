@@ -48,10 +48,10 @@ export function Header() {
           {/* Brand Logo (Exact Approved Logo) */}
           <Link
             href="/"
-            className="flex items-center gap-3 group shrink-0"
+            className="flex items-center gap-2.5 sm:gap-3 group shrink-0 min-w-0"
             aria-label={`${SITE_CONFIG.name} Home`}
           >
-            <div className="relative w-12 h-10 sm:w-14 sm:h-11 shrink-0 overflow-hidden">
+            <div className="relative w-10 h-9 sm:w-14 sm:h-11 shrink-0 overflow-hidden">
               <Image
                 src="/images/logo.png"
                 alt="SPACE INTERIORS PRIVATE LIMITED Logo"
@@ -61,8 +61,8 @@ export function Header() {
                 priority
               />
             </div>
-            <div className="flex flex-col">
-              <span className="font-display text-lg sm:text-xl font-bold tracking-wider text-[#222222] leading-none">
+            <div className="flex flex-col min-w-0">
+              <span className="font-display text-base sm:text-xl font-bold tracking-wider text-[#222222] leading-none truncate">
                 SPACE INTERIORS
               </span>
               <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-[#C99A3B] font-semibold mt-1">

@@ -52,7 +52,7 @@ export default function HomePage() {
   return (
     <>
       {/* 2. Full-Width Interior Design Hero Section */}
-      <section className="relative min-h-[92vh] flex items-center bg-[#222222] text-white pt-20 overflow-hidden">
+      <section className="relative min-h-[85vh] sm:min-h-[92vh] flex items-center bg-[#222222] text-white pt-20 overflow-hidden">
         <Image
           src="/images/hero-living.jpg"
           alt="Luxury minimalist living room interior designed by SPACE INTERIORS PRIVATE LIMITED in Tamil Nadu"
@@ -66,7 +66,7 @@ export default function HomePage() {
           className="absolute inset-0 bg-gradient-to-r from-[#222222]/95 via-[#222222]/70 to-[#222222]/30"
         />
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 w-full">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-28 w-full">
           <FadeIn direction="up" duration={0.65} className="max-w-3xl">
             <p className="inline-flex items-center gap-2 text-xs sm:text-sm uppercase tracking-[0.26em] text-[#C99A3B] font-semibold mb-5">
               <span className="w-8 h-[1px] bg-[#C99A3B]" />
@@ -124,28 +124,28 @@ export default function HomePage() {
                 </p>
               </FadeIn>
 
-              <div className="grid grid-cols-3 gap-6 mt-10 pt-8 border-t border-[#222222]/10">
+              <div className="grid grid-cols-3 gap-3 sm:gap-6 mt-10 pt-8 border-t border-[#222222]/10">
                 <div>
-                  <div className="font-display text-3xl sm:text-4xl font-bold text-[#222222]">
+                  <div className="font-display text-2xl sm:text-4xl font-bold text-[#222222]">
                     250<span className="text-[#C99A3B]">+</span>
                   </div>
-                  <p className="text-xs uppercase tracking-wider text-[#333333]/70 mt-1">
+                  <p className="text-[11px] sm:text-xs uppercase tracking-wider text-[#333333]/70 mt-1">
                     Spaces Delivered
                   </p>
                 </div>
                 <div>
-                  <div className="font-display text-3xl sm:text-4xl font-bold text-[#222222]">
+                  <div className="font-display text-2xl sm:text-4xl font-bold text-[#222222]">
                     12<span className="text-[#C99A3B]">+</span>
                   </div>
-                  <p className="text-xs uppercase tracking-wider text-[#333333]/70 mt-1">
+                  <p className="text-[11px] sm:text-xs uppercase tracking-wider text-[#333333]/70 mt-1">
                     TN Cities Served
                   </p>
                 </div>
                 <div>
-                  <div className="font-display text-3xl sm:text-4xl font-bold text-[#222222]">
+                  <div className="font-display text-2xl sm:text-4xl font-bold text-[#222222]">
                     10<span className="text-[#C99A3B]"> Yr</span>
                   </div>
-                  <p className="text-xs uppercase tracking-wider text-[#333333]/70 mt-1">
+                  <p className="text-[11px] sm:text-xs uppercase tracking-wider text-[#333333]/70 mt-1">
                     Quality Warranty
                   </p>
                 </div>
